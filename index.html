@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de inscrição | Programa Trilhas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+
+    <!-- Lado esquerdo: formulário -->
+    <section class="area-formulario">
+      <header class="cabecalho">
+        <h1 class="titulo">Formulário de inscrição</h1>
+        <p class="subtitulo">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+      </header>
+
+      <form id="form-inscricao" class="formulario" novalidate>
+
+        <fieldset class="grupo">
+          <legend class="grupo-titulo">Informações do participante</legend>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="nome">Nome completo</label>
+            <input class="campo-entrada" type="text" id="nome" name="nome" placeholder="Maria Silva" autocomplete="name">
+          </div>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="nascimento">Data de nascimento</label>
+            <input class="campo-entrada" type="text" id="nascimento" name="nascimento" placeholder="DD/MM/AAAA" inputmode="numeric" autocomplete="bday" aria-describedby="erro-nascimento">
+            <p class="campo-erro" id="erro-nascimento" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="cpf">CPF</label>
+            <input class="campo-entrada" type="text" id="cpf" name="cpf" placeholder="000.000.000-00" inputmode="numeric" aria-describedby="erro-cpf">
+            <p class="campo-erro" id="erro-cpf" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="sexo">Sexo</label>
+            <select class="campo-entrada campo-selecao" id="sexo" name="sexo">
+              <option value="" selected disabled>Selecione</option>
+              <option value="feminino">Feminino</option>
+              <option value="masculino">Masculino</option>
+              <option value="outro">Outro</option>
+              <option value="nao-informar">Prefiro não informar</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="email">E-mail</label>
+            <input class="campo-entrada" type="email" id="email" name="email" placeholder="nome@email.com" autocomplete="email" aria-describedby="erro-email">
+            <p class="campo-erro" id="erro-email" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-rotulo" for="telefone">Telefone</label>
+            <input class="campo-entrada" type="tel" id="telefone" name="telefone" placeholder="(98) 91234-5678" inputmode="tel" autocomplete="tel" aria-describedby="erro-telefone">
+            <p class="campo-erro" id="erro-telefone" aria-live="polite"></p>
+          </div>
+        </fieldset>
+
+        <div class="termos">
+          <input class="termos-caixa" type="checkbox" id="termos" name="termos">
+          <label class="termos-texto" for="termos">
+            Declaro que li e concordo com os
+            <a href="#" class="link">Termos e Condições</a>
+            e com a
+            <a href="#" class="link">Política de Privacidade</a>.
+          </label>
+        </div>
+
+        <div class="acoes">
+          <button type="button" class="botao botao-secundario">Cancelar</button>
+          <button type="submit" class="botao botao-primario">Fazer inscrição</button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- Lado direito: ilustração e logo -->
+    <aside class="area-ilustracao" aria-hidden="true">
+      <img class="ilustracao" src="img/ilustracao.svg" alt="">
+      <img class="logo" src="img/logo-trilhas-inova.svg" alt="">
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
